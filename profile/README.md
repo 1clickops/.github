@@ -11,7 +11,7 @@
 
 ### Start here
 
-- [Ready-made apps](https://www.1clickops.com/apps): WordPress, n8n, Nextcloud and 181 more
+- [Ready-made apps](https://www.1clickops.com/apps): WordPress, n8n, Nextcloud and about 180 more
 - [What size of server do I need?](https://www.1clickops.com/server-size)
 - [Documentation](https://www.1clickops.com/docs)
 - [For developers](https://www.1clickops.com/developers): deploy from Git, pull request previews, staging
